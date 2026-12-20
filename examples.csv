@@ -1,0 +1,16 @@
+id,kind,title,width_mm,depth_mm,height_mm,note,source
+sole,sofa,Sole в Foriver,2180,1100,,Размер в сложенном виде. Уточнить место для раскрытия.,https://moltimobile.ru/proekty/zhk-foriver/#detali-proekta
+nuage,sofa,Nuage Sculpté по проекту,2400,1150,,Радиусный диван. Размеры прямоугольника вокруг него.,https://moltimobile.ru/proekty/nuage-sculpte-paddington-16/#razmery
+corner,sofa,Угловой с ящиком,3200,1600,,Оттоманка слева для стоящего перед диваном.,https://moltimobile.ru/proekty/uglovoy-divan-320-s-yashchikom-dlya-khraneniya/#detali-proekta
+nastro,sofa,Nastro прямой,2820,1120,720,Размер прямой композиции.,https://moltimobile.ru/katalog/divany/nastro/#kompozicii
+island,sofa,Nastro островной,2820,2260,720,Размер островной композиции.,https://moltimobile.ru/katalog/divany/nastro/#kompozicii
+sospesa160,bed,Sospesa под матрас 160 × 200 см,1800,2300,1100,Габарит по каталожному эскизу.,https://moltimobile.ru/katalog/krovati/sospesa/#razmery
+sospesa180,bed,Sospesa под матрас 180 × 200 см,2000,2300,1100,Габарит по каталожному эскизу.,https://moltimobile.ru/katalog/krovati/sospesa/#razmery
+sospesa200,bed,Sospesa под матрас 200 × 200 см,2200,2300,1100,Габарит по каталожному эскизу.,https://moltimobile.ru/katalog/krovati/sospesa/#razmery
+wings,bed,Кровать с крыльями изголовья,2540,2280,1270,"Матрас 2000 × 2000 мм, крылья выступают вперёд на 430 мм.",https://moltimobile.ru/proekty/krovat-s-vysokim-myagkim-izgolovem/#harakteristiki
+radius,wall,Стена со скруглениями,3817,,2390,Ширина стены с закруглениями. Уточнить вынос и развёртку.,https://moltimobile.ru/proekty/krovat-s-vysokim-myagkim-izgolovem/#harakteristiki
+mirrors,wall,Обрамление двух зеркал,,,,"Нужны контуры, глубина зеркал и место для подсветки.",https://moltimobile.ru/proekty/myagkaya-panel-s-zerkalami/#svet
+switch,wall,Вставки под розетки,,,,Проверить центры и контуры проёмов до раскроя.,https://moltimobile.ru/proekty/zhk-beregovoy-2/#detali-proekta
+union,chair,Кресло-кровать UNION,,,,Уточнить габариты в обоих состояниях и подход к спальному месту.,https://moltimobile.ru/proekty/zhk-union-kreslo/#otdykh
+giro,chair,Кресло Giro Luce,,,,Ориентир глубины от 800 до 850 мм. Точный вариант по чертежу.,https://moltimobile.ru/katalog/kresla/giro-luce/#razmery
+gesto,chair,Кресло Gesto Circolare,,,,Ориентир глубины от 870 до 900 мм. Точный вариант по чертежу.,https://moltimobile.ru/katalog/kresla/gesto-circolare/#razmery
